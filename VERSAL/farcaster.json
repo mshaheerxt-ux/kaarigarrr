@@ -1,0 +1,26 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "HandyConnect Finder",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_91e2a54e-73d0-4288-b448-a3388cf97b6b-kw1L6C2vhMQAl1LJnZ57XCd47HF1Pk",
+    "homeUrl": "https://sides-separate-047.app.ohara.ai",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_91e2a54e-73d0-4288-b448-a3388cf97b6b-kw1L6C2vhMQAl1LJnZ57XCd47HF1Pk",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "HandyConnect Finder",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_91e2a54e-73d0-4288-b448-a3388cf97b6b-kw1L6C2vhMQAl1LJnZ57XCd47HF1Pk"
+  },
+  "baseBuilder": {
+    "allowedAddresses": [
+      ""
+    ]
+  }
+}
